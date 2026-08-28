@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# opencode local data — never commit these
+*.db
+*.json
+opencode.db
+auth.json
+opencode.json
+
+# OS
+.DS_Store
+Thumbs.db
